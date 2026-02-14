@@ -1,0 +1,147 @@
+#root {
+  width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.navbar .container {
+  border-radius: 2px;
+}
+
+.navbar .navbar-toggler {
+  margin-left: auto;
+}
+
+.navbar .navbar-nav .nav-item a {
+  transition: color 0.2s ease;
+}
+
+.navbar .navbar-nav .nav-item a:hover {
+  color: #dc3545 !important;
+}
+
+.hero-shell {
+  position: relative;
+}
+
+.hero-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to right,
+    rgba(15, 23, 42, 0.04) 0,
+    rgba(15, 23, 42, 0.04) 1px,
+    transparent 1px,
+    transparent 110px
+  );
+}
+
+.hero-panel {
+  position: relative;
+  z-index: 1;
+  background: #f8faff;
+  border: 1px solid #e7edf5;
+  box-shadow: 0 20px 55px rgba(9, 17, 38, 0.13);
+}
+
+.hero-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  color: #6b7280;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.hero-subtitle {
+  max-width: 480px;
+  color: #6b7280;
+}
+
+.hero-photo-wrap {
+  position: relative;
+}
+
+.hero-photo-wrap::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%) rotate(-8deg);
+  width: min(380px, 85%);
+  height: 120px;
+  background: linear-gradient(90deg, #dbe5f7, #cfd9ea);
+  opacity: 0.55;
+  filter: blur(1px);
+}
+
+.hero-photo {
+  position: relative;
+  z-index: 1;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
+}
+
+.page-card {
+  border: 1px solid #dbe5ef;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.page-card p {
+  margin-bottom: 0.7rem;
+  color: #334155;
+}
+
+.page-card a {
+  text-decoration: none;
+}
+
+.page-card a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+  .navbar .container {
+    align-items: flex-start;
+    row-gap: 0.35rem;
+  }
+
+  .navbar .navbar-collapse {
+    width: 100%;
+  }
+
+  .navbar .navbar-nav {
+    width: 100%;
+    border-top: 1px solid #edf1f6;
+    padding-top: 0.5rem;
+  }
+
+  .navbar .navbar-nav .nav-item {
+    width: 100%;
+  }
+
+  .navbar .navbar-nav .nav-item a {
+    display: block;
+    width: 100%;
+    padding: 0.45rem 0.2rem !important;
+  }
+
+  .hero-panel {
+    padding: 1.25rem !important;
+  }
+
+  .hero-photo {
+    max-height: 360px;
+  }
+}
